@@ -1,0 +1,139 @@
+{
+  "logoUrl": "./uploads/img-1774862670069.png",
+  "logoHeight": 120,
+  "heroTitle": "掌控空間，定義秩序",
+  "heroSubtitle": "系統教父 — 以極致的底層邏輯，重塑您的居家美學。",
+  "heroBg": "./uploads/img-1774862694097.png",
+  "sectionTitleConcept": "關於我們",
+  "conceptText": "在「系統教父」，我們不只是在製造家具，我們是在制定空間的規則。\n我們深知，真正的奢華不在於繁複的裝飾，而在於底層邏輯的極致展現。透過精密的結構計算與美學比例，我們將原本凌亂的生活轉化為井然有序的藝術品。讓每一吋空間都聽命於您的意志，這就是「系統教父」的絕對堅持。",
+  "sectionTitleSeries": "系列介紹",
+  "series": [
+    {
+      "img1": "./uploads/img-1774863062521.png",
+      "img2": "./uploads/img-1774863068684.png",
+      "img3": "./uploads/img-1774863073731.png",
+      "title": "【客廳系列】",
+      "desc": "掌控客廳的視覺絕對核心，從一套完美的系統櫃開始。我們以精密的底層邏輯與極致工藝，為您量身打造無痕收納與質感展示的空間主牆。將繁雜生活隱於無形，重塑空間秩序，完美演繹專屬於您的現代奢華美學。"
+    },
+    {
+      "img1": "./uploads/img-1774863162401.png",
+      "img2": "./uploads/img-1774863166923.png",
+      "img3": "./uploads/img-1774863171092.png",
+      "title": "【玄關系列】",
+      "desc": "玄關，是展現品味的第一道防線。我們以極致底層邏輯打造玄關系統櫃，將鞋履雜物完美收納於無形。結合精密模組與頂級材質，兼顧迎賓大氣與高效機能。讓您推開大門的瞬間，即刻感受絕對的空間秩序與奢華寧靜。"
+    },
+    {
+      "img1": "./uploads/img-1774921319542.png",
+      "img2": "./uploads/img-1774921324644.png",
+      "img3": "./uploads/img-1774921328796.png",
+      "title": "【書房系列】",
+      "desc": "書房，是淬鍊思想的絕對私域。我們以極致底層邏輯打造書房系統櫃，將人體工學與精密收納完美融合。讓珍藏智庫與辦公設備井然歸位，為您構築靜謐且高效的運籌空間，在無痕秩序中，展現不凡的領袖格局。"
+    },
+    {
+      "img1": "./uploads/img-1774921903768.png",
+      "img2": "./uploads/img-1774921907704.png",
+      "img3": "./uploads/img-1774921911050.png",
+      "title": "【主臥室】",
+      "desc": "主臥房，是沉澱心靈的最終私域。我們以精密收納體系，將四季衣履與珍貴收藏井然歸位。透過無痕感官設計與極致工藝，將繁雜隱於秩序之下，為您構築純粹且寧靜的睡眠氛圍，在私密空間中完美定義絕對的居家隱私。"
+    },
+    {
+      "img1": "./uploads/img-1774929806467.png",
+      "img2": "./uploads/img-1774929809718.png",
+      "img3": "./uploads/img-1774929813726.png",
+      "title": "廚房系列",
+      "desc": "廚房，是品味生活的核心。**我們以極致底層邏輯優化烹飪動線，將繁瑣備品與頂級廚具完美收整於無形。透過精密模組與耐候材質，在機能與美學間達成絕對平衡。為您建構流暢的廚藝空間，於餐食之間演繹非凡的居家秩序。"
+    },
+    {
+      "img1": "./uploads/img-1774930251772.png",
+      "img2": "./uploads/img-1774930372504.png",
+      "img3": "./uploads/img-1774930902731.png",
+      "title": "兒童房",
+      "desc": "兒童房，是孕育未來的創意工坊。**我們以絕對安全為底層邏輯，嚴選頂級環保材質，打造能隨成長彈性調節的系統模組。將繽紛創意與學用品井然歸位，在美學與秩序中激發潛能，為孩子築起最安心且多變的成長堡壘。"
+    }
+  ],
+  "sectionTitleShowrooms": "展館空間",
+  "showrooms": [
+    {
+      "name": "台北三重旗艦館",
+      "address": "241台灣新北市三重區重新路二段70號",
+      "mapIframe": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3614.18058860729!2d121.49505917618!3d25.0618676371674!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3442a918c8413709%3A0x2cb26bb457f0fc5e!2zMjQx5paw5YyX5biC5LiJ6YeN5Y2A6YeN5paw6Lev5LqM5q61NzDomZ8!5e0!3m2!1szh-TW!2stw!4v1774934239459!5m2!1szh-TW!2stw\" width=\"600\" height=\"450\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer-when-downgrade\"></iframe>"
+    },
+    {
+      "name": "台中館",
+      "address": "404台灣臺中市北區健行路352巷1弄5號",
+      "mapIframe": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d910.0862964445947!2d120.6822904696185!3d24.15962402228551!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x34693d63d6b5d1f9%3A0x791d8989e7db6663!2zNDA06Ie65Lit5biC5YyX5Y2A5YGl6KGM6LevMzUy5be3MeW8hDXomZ8!5e0!3m2!1szh-TW!2stw!4v1774934109522!5m2!1szh-TW!2stw\" width=\"600\" height=\"450\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer-when-downgrade\"></iframe>"
+    },
+    {
+      "name": "汐止館",
+      "address": "221台灣新北市汐止區大同路三段21號",
+      "mapIframe": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3613.8010642854174!2d121.66269287618015!3d25.074730936648734!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x345d530f63f82cd1%3A0xd05189303058885a!2zMjIx5paw5YyX5biC5rGQ5q2i5Y2A5aSn5ZCM6Lev5LiJ5q61MjHomZ8!5e0!3m2!1szh-TW!2stw!4v1774934295629!5m2!1szh-TW!2stw\" width=\"600\" height=\"450\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer-when-downgrade\"></iframe>"
+    },
+    {
+      "name": "苗栗館",
+      "address": "360台灣苗栗縣苗栗市民族路101巷57號",
+      "mapIframe": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3628.78150419219!2d120.81406427616935!3d24.56221155712553!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3469ac0866271545%3A0xb42cb7ffb05518f9!2zMzYw6IuX5qCX57ij6IuX5qCX5biC5rCR5peP6LevMTAx5be3NTfomZ8!5e0!3m2!1szh-TW!2stw!4v1774934372436!5m2!1szh-TW!2stw\" width=\"600\" height=\"450\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer-when-downgrade\"></iframe>"
+    }
+  ],
+  "sectionTitlePartners": "協作品牌",
+  "partners": [
+    {
+      "logo": "",
+      "industry": "聯絡我們",
+      "desc": "241台灣新北市三重區重新路二段70號"
+    }
+  ],
+  "globalContact": {
+    "phone": "0800-123-456",
+    "email": "service@systemgodfather.com"
+  },
+  "socialLinks": {
+    "fb": "https://www.facebook.com/profile.php?id=61586051461947",
+    "line": "https://line.me"
+  },
+  "folders": [
+    {
+      "id": "root",
+      "name": "實作案例 (根目錄)",
+      "parentId": null
+    },
+    {
+      "id": "f_1774866466676",
+      "name": "客廳系列",
+      "parentId": "root"
+    },
+    {
+      "id": "f_1774866486104",
+      "name": "房間收納",
+      "parentId": "root"
+    },
+    {
+      "id": "f_1774866528982",
+      "name": "儲藏收納",
+      "parentId": "root"
+    },
+    {
+      "id": "f_1774866559038",
+      "name": "廚房櫥櫃",
+      "parentId": "root"
+    }
+  ],
+  "gallery": [],
+  "contactInfo": {
+    "phone": "02-2345-6789",
+    "address": "台北市大安區系統大道1號",
+    "mapIframe": ""
+  },
+  "sectionTitleFeatures": "相關資源",
+  "features": [
+    {
+      "img": "./feature-1.jpg",
+      "title": "展示概念館",
+      "desc": "研發隱藏式導軌與彈壓開啟系統，讓櫃體表面完全不見任何五金痕跡，達成視覺上的絕對安靜。"
+    },
+    {
+      "img": "./feature-2.jpg",
+      "title": "協作品牌",
+      "desc": "嚴選 E0 等級超低甲醛基材，搭配航太級抗磨塗層。即使在極端條件下，依然能保持結構穩定。"
+    }
+  ]
+}
